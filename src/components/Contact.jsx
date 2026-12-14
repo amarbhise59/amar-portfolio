@@ -2,7 +2,6 @@
 import React, { useState } from "react";
 import {
   FaEnvelope,
-  FaPhone,
   FaLinkedin,
   FaGithub,
   FaCopy

@@ -2,7 +2,6 @@
 import React from "react";
 import {
   FaBriefcase,
-  FaCode,
   FaCheckCircle,
   FaLaptopCode,
   FaGraduationCap,
