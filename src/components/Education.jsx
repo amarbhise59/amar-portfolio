@@ -1,39 +1,72 @@
 
 import React from "react";
+import { FaGraduationCap, FaUniversity, FaBookOpen } from "react-icons/fa";
 import "./Education.css";
 
 function Education() {
   return (
     <section className="education-section" id="education">
+
       <div className="education-container">
 
-        <h2 className="education-title">
-          My <span>Education</span>
-        </h2>
+        <div className="education-heading">
+          <span>ACADEMIC BACKGROUND</span>
 
-        <p className="education-subtitle">
-          My academic journey and qualifications.
-        </p>
+          <h2>
+            My <span>Education</span>
+          </h2>
 
-        <div className="education-card">
-          <div className="education-icon">🎓</div>
+          <p>
+            My academic journey and educational qualifications.
+          </p>
+        </div>
 
-          <div className="education-content">
-            <span className="education-tag">Graduation</span>
+        <div className="education-timeline">
 
-            <h3>B.Tech - Information Technology</h3>
+          <div className="education-card">
 
-            <h4>Aditya Engineering College</h4>
+            <div className="education-icon">
+              <FaGraduationCap />
+            </div>
 
-            <p>
-              Completed my graduation in Information Technology.
-              Developed a strong foundation in programming,
-              software development and database management.
-            </p>
+            <div className="education-content">
+
+              <div className="education-top">
+                <span className="education-tag">
+                  Graduation
+                </span>
+
+                <span className="education-status">
+                  Completed
+                </span>
+              </div>
+
+              <h3>B.Tech - Information Technology</h3>
+
+              <h4>
+                <FaUniversity />
+                Aditya Engineering College
+              </h4>
+
+              <p>
+                Completed my graduation in Information Technology.
+                Developed a strong foundation in programming,
+                software development, database management and
+                problem-solving.
+              </p>
+
+              <div className="education-highlight">
+                <FaBookOpen />
+                <span>Focus: Java Programming, Software Development & Databases</span>
+              </div>
+
+            </div>
           </div>
+
         </div>
 
       </div>
+
     </section>
   );
 }

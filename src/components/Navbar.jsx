@@ -8,6 +8,7 @@ const navLinks = [
   { name: "Skills", id: "skills" },
   { name: "Projects", id: "projects" },
   { name: "Education", id: "education" },
+  { name: "Experience", id: "experience" },
   { name: "Contact", id: "contact" }
 ];
 
@@ -22,7 +23,10 @@ function Navbar() {
       navLinks.forEach((link) => {
         const section = document.getElementById(link.id);
 
-        if (section && window.scrollY >= section.offsetTop - 150) {
+        if (
+          section &&
+          window.scrollY >= section.offsetTop - 150
+        ) {
           current = link.id;
         }
       });
@@ -46,10 +50,17 @@ function Navbar() {
   return (
     <header className="navbar-container">
       <nav className="navbar">
-        <a href="#home" className="logo">
+
+        {/* Logo */}
+        <a
+          href="#home"
+          className="logo"
+          onClick={() => handleNavClick("home")}
+        >
           Amar<span>.</span>
         </a>
 
+        {/* Navigation Links */}
         <ul
           id="mobile-navigation"
           className={`nav-links ${menuOpen ? "active" : ""}`}
@@ -58,7 +69,9 @@ function Navbar() {
             <li key={link.id}>
               <a
                 href={`#${link.id}`}
-                className={activeLink === link.id ? "active-link" : ""}
+                className={
+                  activeLink === link.id ? "active-link" : ""
+                }
                 onClick={() => handleNavClick(link.id)}
               >
                 {link.name}
@@ -67,26 +80,33 @@ function Navbar() {
           ))}
         </ul>
 
+        {/* Right Side */}
         <div className="nav-right">
+
+          {/* Resume Button */}
           <a
-            href="#contact"
+            href="/Amar-Resume.pdf"
             className="nav-btn"
-            onClick={() => handleNavClick("contact")}
+            target="_blank"
+            rel="noopener noreferrer"
           >
-            Let's Talk <span>↗</span>
+          Resume 
           </a>
 
+          {/* Mobile Menu Button */}
           <button
             className={`menu-toggle ${menuOpen ? "open" : ""}`}
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle navigation menu"
             aria-expanded={menuOpen}
             aria-controls="mobile-navigation"
+            type="button"
           >
             <span></span>
             <span></span>
             <span></span>
           </button>
+
         </div>
       </nav>
     </header>

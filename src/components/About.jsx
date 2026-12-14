@@ -6,77 +6,58 @@ function About() {
   return (
     <section className="about-section" id="about">
 
-      <div className="about-heading">
-        <span>GET TO KNOW ME</span>
-        <h2>About <span>Me</span></h2>
-        <p>A little introduction about myself</p>
-      </div>
-
       <div className="about-container">
 
-        <div className="about-image">
-          <img src="/amar.jpg" alt="Amar Bhise" />
-          <div className="image-border"></div>
+        <div className="about-left">
+          <span className="about-label">ABOUT</span>
+
+          <h2>
+            Entry-level Java developer,
+            <span> backend-first.</span>
+          </h2>
+
+          <p className="about-description">
+            I have a B.Tech in Information Technology (2022–2025)
+            and completed a Java Full Stack Development course
+            at Veracity Software in Pune. I have built four
+            projects covering REST APIs, JPA persistence,
+            a React UI and JWT security.
+          </p>
+
+          <p className="about-goal">
+            I'm looking for my first full-time role as a
+            Java Backend or Full Stack developer.
+          </p>
+
         </div>
 
-        <div className="about-content">
+        <div className="about-right">
 
-          <h3>
-            I'm Amar Bhise,
-            <span> Java Full Stack Developer</span>
-          </h3>
-
-          <p>
-            I am a B.Tech graduate in Information Technology
-            with a strong interest in software development.
-            I enjoy building web applications using Java,
-            Spring Boot, React.js and MySQL.
-          </p>
-
-          <p>
-            I have developed a Digital Wallet application
-            featuring wallet management, money transfers,
-            transaction history and REST API integration.
-            I am passionate about learning new technologies
-            and improving my programming skills.
-          </p>
-
-          <div className="about-details">
-
-            <div>
-              <strong>Name:</strong>
-              <span>Amar Bhise</span>
-            </div>
-
-            <div>
-              <strong>Degree:</strong>
-              <span>B.Tech (Information Technology)</span>
-            </div>
-
-            <div>
-              <strong>Role:</strong>
-              <span>Java Developer Fresher</span>
-            </div>
-
-            <div>
-              <strong>Location:</strong>
-              <span>Pune, Maharashtra</span>
-            </div>
-
+          <div className="about-info-card">
+            <span>LOOKING FOR</span>
+            <h3>Java Backend / Full Stack Developer</h3>
+            <p>Entry Level</p>
           </div>
 
-          <a
-            href="/Amar-Resume.pdf"
-            className="about-btn"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Download Resume ↗
-          </a>
+          <div className="about-info-card">
+            <span>AVAILABILITY</span>
+            <h3 className="about-highlight">Immediate Joiner</h3>
+          </div>
+
+          <div className="about-info-card">
+            <span>LOCATION</span>
+            <h3>Pune, Maharashtra</h3>
+          </div>
+
+          <div className="about-info-card">
+            <span>EDUCATION</span>
+            <h3>B.Tech, Information Technology</h3>
+            <p>2022 – 2025</p>
+          </div>
 
         </div>
-      </div>
 
+      </div>
     </section>
   );
 }
