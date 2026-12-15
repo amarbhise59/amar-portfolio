@@ -51,7 +51,7 @@ function Navbar() {
     <header className="navbar-container">
       <nav className="navbar">
 
-        {/* Logo */}
+        {/* LOGO */}
         <a
           href="#home"
           className="logo"
@@ -60,7 +60,7 @@ function Navbar() {
           Amar<span>.</span>
         </a>
 
-        {/* Navigation Links */}
+        {/* NAVIGATION LINKS */}
         <ul
           id="mobile-navigation"
           className={`nav-links ${menuOpen ? "active" : ""}`}
@@ -80,20 +80,19 @@ function Navbar() {
           ))}
         </ul>
 
-        {/* Right Side */}
+        {/* RIGHT SIDE */}
         <div className="nav-right">
 
-          {/* Resume Button */}
           <a
             href="/Amar-Resume.pdf"
             className="nav-btn"
             target="_blank"
             rel="noopener noreferrer"
           >
-          Resume 
+            Resume
           </a>
 
-          {/* Mobile Menu Button */}
+          {/* HAMBURGER BUTTON */}
           <button
             className={`menu-toggle ${menuOpen ? "open" : ""}`}
             onClick={() => setMenuOpen(!menuOpen)}
