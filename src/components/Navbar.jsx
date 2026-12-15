@@ -80,11 +80,10 @@ function Navbar() {
           ))}
         </ul>
 
-        {/* RIGHT SIDE */}
         <div className="nav-right">
 
           <a
-            href="/Amar-Resume.pdf"
+            href="/Amar_Bhise_Software_Developer_Resume"
             className="nav-btn"
             target="_blank"
             rel="noopener noreferrer"
