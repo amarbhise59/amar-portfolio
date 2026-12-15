@@ -39,10 +39,8 @@ function Home() {
             </a>
 
             <a
-              href="/Amar-Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="secondary-btn"
+              href="/Amar_Bhise_Software_Developer_Resume.pdf"
+               className="nav-btn"
             >
               Download Resume <FaDownload />
             </a>
