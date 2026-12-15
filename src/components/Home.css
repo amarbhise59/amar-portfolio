@@ -22,8 +22,6 @@
   max-width: 680px;
 }
 
-/* Availability */
-
 .availability {
   display: inline-flex;
   align-items: center;
@@ -44,8 +42,6 @@
   background: #6ee7b7;
   box-shadow: 0 0 10px #6ee7b7;
 }
-
-/* Heading */
 
 .home-content h1 {
   font-size: clamp(32px, 4vw, 48px);
@@ -120,8 +116,6 @@
   transform: translateY(-3px);
 }
 
-/* Home Social Links */
-
 .home-social-links {
   display: flex;
   flex-direction: row;
@@ -155,8 +149,6 @@
   color: #c4a1ff;
 }
 
-/* Circular Profile Photo */
-
 .home-image {
   display: flex;
   justify-content: center;
@@ -188,8 +180,6 @@
   border-radius: 50%;
   display: block;
 }
-
-/* Tablet and Mobile */
 
 @media (max-width: 768px) {
   .home {
@@ -231,8 +221,6 @@
     height: 260px;
   }
 }
-
-/* Small Mobile */
 
 @media (max-width: 400px) {
   .profile-image-wrapper {

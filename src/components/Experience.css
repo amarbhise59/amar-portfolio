@@ -79,8 +79,6 @@
   border-radius: 50%;
 }
 
-/* Icon */
-
 .experience-icon {
   min-width: 50px;
   height: 50px;
@@ -93,7 +91,6 @@
   font-size: 22px;
 }
 
-/* Content */
 
 .experience-content {
   flex: 1;
@@ -133,8 +130,6 @@
   margin: 0 0 18px;
 }
 
-/* Duration */
-
 .experience-duration {
   display: inline-flex;
   align-items: center;
@@ -152,16 +147,12 @@
   color: #c4a1ff;
 }
 
-/* Description */
-
 .experience-content p {
   color: #b9b9cf;
   font-size: 13px;
   line-height: 1.9;
   margin: 0 0 13px;
 }
-
-/* Skills */
 
 .experience-skills {
   display: flex;
@@ -178,8 +169,6 @@
   color: #c4a1ff;
   font-size: 11px;
 }
-
-/* Highlight */
 
 .experience-highlight {
   display: flex;
@@ -199,7 +188,6 @@
   flex-shrink: 0;
 }
 
-/* Responsive */
 
 @media (max-width: 768px) {
   .experience-section {

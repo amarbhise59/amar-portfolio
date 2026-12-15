@@ -21,8 +21,6 @@
   position: relative;
 }
 
-/* LOGO */
-
 .logo {
   color: #ececf6;
   font-size: 27px;
@@ -35,8 +33,6 @@
 .logo span {
   color: #a78bfa;
 }
-
-/* NAVIGATION LINKS */
 
 .nav-links {
   display: flex;
@@ -79,16 +75,12 @@
   width: 100%;
 }
 
-/* RIGHT SIDE */
-
 .nav-right {
   display: flex;
   align-items: center;
   gap: 8px;
   flex-shrink: 0;
 }
-
-/* RESUME BUTTON */
 
 .nav-btn {
   display: inline-flex;
