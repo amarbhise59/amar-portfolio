@@ -82,12 +82,14 @@ function Navbar() {
 
         <div className="nav-right">
 
-          <a
-               href="/Amar_Bhise_Software_Developer_Resume.pdf"
-               className="nav-btn"
-          >
-              Resume
-            </a>
+        <a
+              href="/Amar_Bhise_Software_Developer_Resume.pdf"
+              className="nav-btn"
+             target="_blank"
+               rel="noopener noreferrer"
+              >
+                Resume
+             </a>
 
           {/* HAMBURGER BUTTON */}
           <button

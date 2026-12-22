@@ -40,7 +40,8 @@ function Home() {
 
             <a
               href="/Amar_Bhise_Software_Developer_Resume.pdf"
-               className="nav-btn"
+                className="nav-btn"
+               download="Amar_Bhise_Resume.pdf"
             >
               Download Resume <FaDownload />
             </a>
